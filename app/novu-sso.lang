@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: Novu 的 TOS 认证网关、访问审计与 webhook 事件入口；把通知/工作流/订阅者/集成/主题/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: Novu 的 TOS 认证网关、访问审计与 webhook 事件入口；把通知/工作流/订阅者/集成/主题/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: Novu 的 TOS 认证网关、访问审计与 webhook 事件入口；把通知/工作流/订阅者/集成/主题/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: Novu 的 TOS 认证网关、访问审计与 webhook 事件入口；把通知/工作流/订阅者/集成/主题/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Novu Notification Hub"
+auth = "Awa"
+descript = "Novu Notification Hub: TOS-authenticated gateway, access audit and webhook event bridge for Novu. Normalizes notification, workflow, subscriber, integration, topic, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/novu-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
